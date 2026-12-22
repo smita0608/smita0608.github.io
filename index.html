@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smita Priyadarshani | Computer Vision</title>
+<meta name="description" content="Smita Priyadarshani, R&amp;D engineer at YKK Corporation in Tokyo. Research in video understanding, human motion analysis and few-shot learning.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<nav aria-label="Main"><a href="#research">Research</a><a href="#experience">Experience</a><a href="#about">About me</a></nav>
+<main>
+<header>
+<h1>Smita Priyadarshani</h1>
+<img class="portrait" alt="Smita Priyadarshani" src="images/smita.jpg?v=7" width="1680" height="2048" fetchpriority="high">
+<div class="bio">
+<p>I’m an R&amp;D engineer at YKK Corporation in Tokyo, where I work on computer vision and deep learning.</p>
+<p>My research focuses on video understanding and human motion analysis. I’m particularly interested in learning representations of human actions that transfer across people and environments with few labelled examples.</p>
+<p>At YKK, I lead computer vision projects from data collection and model development through testing on the factory floor.</p>
+<div class="links"><a href="mailto:priyadarshanismita11@gmail.com">priyadarshanismita11@gmail.com</a><a href="https://drive.google.com/file/d/1MY0gHwDzl2TxhN3TkevI5El7NkfwpUmk/view?usp=sharing">CV</a><a href="https://github.com/smita0608">GitHub</a><a href="https://www.linkedin.com/in/smita-p-03a9b2185/">LinkedIn</a></div>
+</div>
+</header>
+<section id="research">
+<h2>Selected research</h2>
+<article>
+<a class="figure" href="images/fisher-prototypes.jpg"><img loading="lazy" src="images/fisher-prototypes.jpg" alt="Fisher-weighted prototypes across domains"></a>
+<div><div class="venue">IEEE GCCE 2026 · Oral</div>
+<h3>Fisher-Weighted Prototypes for Domain Generalization in Action Recognition</h3>
+<div class="authors"><span class="me">S. Priyadarshani</span>, S. Jeong, C. Kuramitsu, R. Nutaba, A. C. Shetty, H. Watanabe</div>
+<p>I developed a method for recognising actions in a new environment from five labelled examples per class. I used Fisher scores to give more weight to features that consistently distinguish actions across training environments. The model then compares each new video with the average feature vector for each class, without retraining.</p></div>
+</article>
+<article>
+<a class="figure" href="images/hue-augmentation.jpg"><img loading="lazy" src="images/hue-augmentation.jpg" alt="Examples of fasteners in the original and augmented colours"></a>
+<div><div class="venue">IEEE GCCE 2026 · Oral</div>
+<h3>Reference-Guided Foreground Hue Augmentation for Defect Classification with Diverse Object Colors</h3>
+<div class="authors"><span class="me">S. Priyadarshani</span>, M. Tanaka, R. Su, I. Wijaya, C. Kuramitsu</div>
+<p>We had few examples of defects in certain fastener colours. I worked with factory staff to identify gaps in the data and developed a way to vary the hue and brightness of each fastener using a reference colour. Preserving the surface texture and background kept the defects visible. Classification accuracy improved by 11% in our experiments.</p></div>
+</article>
+<article>
+<a class="figure" href="images/apms-monitor.png"><img loading="lazy" src="images/apms-monitor.png" alt="The system identifies the parts feeder task at workstation M4. Annotations show hand tracking, elapsed time, prediction confidence and the session history."></a>
+<div><div class="venue">IFIP APMS 2025 · Oral</div>
+<h3><a href="https://link.springer.com/chapter/10.1007/978-3-032-03515-8_37">Automating Task Monitoring in Industrial Settings using Combined Gesture Recognition and Object Detection</a></h3>
+<div class="authors"><span class="me">S. Priyadarshani</span>, K. Koizumi, C. Kuramitsu, H. Watanabe, S. Jeong</div>
+<p>I built a system that identifies and times assembly tasks from a worker’s first-person video. An attention-based bidirectional LSTM recognises gestures from hand movements. I combined its predictions with YOLOv8 object detections to distinguish similar gestures performed with different tools. Gesture recognition accuracy reached 98.6% on factory data.</p></div>
+</article>
+<article>
+<a class="figure" href="images/rehab_IWAIT.jpeg"><img loading="lazy" src="images/rehab_IWAIT.jpeg" alt="Illustration of shoulder abduction assessment showing three stages of an arm raise, joint angles, movement over time and example clinical metrics."></a>
+<div><div class="venue">IWAIT 2024 · Oral</div>
+<h3><a href="https://doi.org/10.1117/12.3019108">Attention-Enhanced Graph Convolutional Network for Assessing Rehabilitation Exercises</a></h3>
+<div class="authors"><span class="me">S. Priyadarshani</span>, H. Watanabe</div>
+<p>For my master’s thesis, I developed a spatial–temporal graph convolutional network to score rehabilitation exercises from 3D joint trajectories. I added non-local attention so the model could relate joints that are far apart in the skeleton, such as the shoulder and hip during an arm raise.</p></div>
+</article>
+</section>
+<section id="publications"><h2>Other publications</h2><div class="paper"><div class="venue">IWAIT 2027 · Accepted</div><div><h3>Hypothesis-Gated Translation Regularization for Low-Parallax Deep Visual Odometry</h3><div class="authors">R. Nutaba, A. C. Shetty, H. Watanabe, <span class="me">S. Priyadarshani</span>, S. Jeong, C. Kuramitsu</div></div></div>
+<div class="paper"><div class="venue">IWAIT 2027 · Accepted</div><div><h3>Depth-Free Geometric Masking of Dynamic Objects for Monocular Visual Odometry</h3><div class="authors">A. C. Shetty, R. Nutaba, H. Watanabe, <span class="me">S. Priyadarshani</span>, S. Jeong, C. Kuramitsu</div></div></div>
+<div class="paper"><div class="venue">IEEE GCCE 2026 · Poster</div><div><h3>Depth-Guided Masking for Robust Monocular Visual Odometry in Egocentric Video</h3><div class="authors">R. Nutaba, K. Koizumi, H. Watanabe, <span class="me">S. Priyadarshani</span>, S. Jeong, C. Kuramitsu</div></div></div>
+</section>
+<section id="experience">
+<h2>Experience</h2>
+<div class="entry"><span class="date">June 2024 – Present</span><div><h3>R&amp;D Engineer · YKK Corporation</h3>
+<p>I lead the development and factory testing of a video-based activity recognition system. I used knowledge distillation to train a smaller model that achieved 94% sequence-level accuracy at one-seventh of the original inference cost.</p></div></div>
+<div class="entry"><span class="date">April 2023 – March 2024</span><div><h3>Research Intern · YKK Corporation</h3>
+<p>In a joint project with Waseda University, I built the first prototype for monitoring assembly work with a wearable camera.</p></div></div>
+</section>
+<section id="education">
+<h2>Education</h2>
+<div class="entry"><span class="date">April 2022 – March 2024</span><div><h3>Waseda University · Tokyo, Japan</h3><p>MS in Computer Science and Communications Engineering</p></div></div>
+<div class="entry"><span class="date">August 2017 – May 2021</span><div><h3>Birla Institute of Technology, Mesra · India</h3><p>Bachelor’s degree in Information Technology</p></div></div>
+</section>
+<section id="scholarships">
+<h2>Scholarships</h2>
+<div class="entry"><span class="date">2023 – 2024</span><div>Japanese Government (MEXT) Scholarship</div></div>
+<div class="entry"><span class="date">2022 – 2023</span><div>Monbukagakusho Honors Scholarship (JASSO)</div></div>
+</section>
+<section id="about">
+<h2>About me</h2>
+<div class="story">
+<p>I first became interested in AI during my second year of university. I remember wondering how a computer could tell a cat from a dog. Was it looking at the ears, the shape of the face, the texture of the fur, or something entirely different? What fascinated me was how much went into teaching a machine something we do almost effortlessly.</p>
+<p>That curiosity still shapes how I approach research. Whenever I come across an interesting method, I like to form my own intuition about why it works and put it to the test. Sometimes, what starts as a small question turns into weeks of experimentation. That's probably my favourite part of research.</p>
+<p>Outside work, I enjoy exploring Japan, from its mountain landscapes to quiet neighbourhoods. I've recently taken up photography, which gives me another excuse to wander around with my camera. I also love sketching portraits.</p>
+</div>
+</section>
+<dialog aria-labelledby="caption"><form method="dialog"><a target="_blank" rel="noopener">Open full-size image ↗</a><button autofocus>Close ×</button></form><img alt=""><p id="caption"></p></dialog>
+<script>
+const viewer=document.querySelector('dialog');
+if(viewer.showModal) for(const a of document.querySelectorAll('.figure')){
+ a.setAttribute('aria-haspopup','dialog');
+ a.addEventListener('click',e=>{
+ if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+ e.preventDefault();
+ viewer.querySelector('img').src=a.href;
+ viewer.querySelector('a').href=a.href;
+ viewer.querySelector('p').textContent=a.querySelector('img').alt;
+ viewer.showModal();
+ });
+}
+</script>
+</main>
+<footer><a href="#top">Back to top ↑</a></footer>
+</body></html>
